@@ -24,10 +24,25 @@ cv2.rectangle(imagen_con_roi, (x, y), (x+w, y+h), (0, 255, 0), 3)
 #mostrar("ROI seleccionado", imagen_con_roi)
 #mostrar("ROI extraído", roi)
 
-#    guardar("01_roi_extraido.jpg", roi)
+#guardar("01_roi_extraido.jpg", roi)
 
-zoom_vecino, zoom_lineal, zoom_cubico = zoom(roi)
+# Ejemplo del zoom
 
-mostrar("Zoom - Vecino más cercano", zoom_vecino)
-mostrar("Zoom - Interpolación lineal", zoom_lineal)
-mostrar("Zoom - Interpolación cúbica", zoom_cubico)
+#zoom_vecino, zoom_lineal, zoom_cubico = zoom(roi)
+
+#mostrar("Zoom - Vecino más cercano", zoom_vecino)
+#mostrar("Zoom - Interpolación lineal", zoom_lineal)
+#mostrar("Zoom - Interpolación cúbica", zoom_cubico)
+
+#imagen_alargada_x, imagen_alargada_y = alargamiento(imagen)
+
+#mostrar("Alargamiento horizontal", imagen_alargada_x)
+#mostrar("Alargamiento vertical", imagen_alargada_y)
+
+#imagen_encogida = encogimiento(imagen)
+
+#mostrar("Encogimiento", imagen_encogida)
+
+imagen_rotada = rotacion(imagen, 30)
+
+mostrar("Rotación", imagen_rotada)
